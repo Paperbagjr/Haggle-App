@@ -1,0 +1,25 @@
+# Prices may be used for 7 days. New ones replace the old ones about every
+# hour, so this only has something to delete when no new prices have come for
+# days.
+name: Delete old prices
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  expire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete price files older than 5 days
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          old=$(date -u -d '5 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release view prices --json assets --jq ".assets[] | select(.updatedAt < \"$old\") | .name" > old.txt
+          while read -r name; do
+            gh release delete-asset prices "$name" --yes
+          done < old.txt
