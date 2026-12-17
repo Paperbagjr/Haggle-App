@@ -8,13 +8,13 @@ Haggle App doesn't collect anything about you. You don't make an account, and th
 
 The app asks GitHub for new price files about once an hour. Once a day it also checks if there's a newer version of the app.
 
-These are normal downloads. They include the app's name and version, and you can tell from which price file it asks for whether you picked Horde or Alliance. GitHub can see your IP address, like any website you visit, and [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement) says what they do with it. I can see how many times a file has been downloaded, but not who downloaded it.
+These are normal downloads. They include the app's name and version, and you can tell from which price file it asks for which region, ruleset and faction you picked. GitHub can see your IP address, like any website you visit, and [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement) says what they do with it. I can see how many times a file has been downloaded, but not who downloaded it.
 
 ## What's saved on your PC
 
-Your faction, your WoW folder and a log are saved in `%LOCALAPPDATA%\Haggle App`. The prices go in WoW's AddOns folder. If you tick "Start with Windows", the app adds itself to the list of programs Windows starts.
+The region, ruleset and faction you picked, your WoW folder and a log are saved in `%LOCALAPPDATA%\Haggle App`. The prices go in WoW's AddOns folder. If you tick "Start with Windows", the app adds itself to the list of programs Windows starts.
 
-To find WoW, it looks at the install folders in Windows' list of installed programs. In your WoW folder it only checks that Haggle is there and which version of the game it's for. It doesn't read your characters or your other addons. None of this leaves your PC.
+To find WoW, it looks at the install folders in Windows' list of installed programs. In your WoW folder it checks that Haggle is there and which version of the game it's for, and it reads your region (US or EU) from WoW's settings file, `Config.wtf`, so the right one is already picked for you. It doesn't read your characters or your other addons. None of this leaves your PC.
 
 ## The price files
 

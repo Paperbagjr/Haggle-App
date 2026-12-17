@@ -4,14 +4,14 @@ This is a small Windows program that keeps the prices in [Haggle](https://www.cu
 
 **[Download Haggle App](https://github.com/Paperbagjr/Haggle-App/releases/latest/download/Haggle-App.exe)**
 
-It's free and works on Windows 10 and 11. There are prices for Horde and Alliance on the US Normal realms. You need Haggle 1.3.0 or newer.
+It's free and works on Windows 10 and 11. There are prices for Horde and Alliance on Normal, PvP, RP and RP-PvP, in the US and in Europe. You need Haggle 1.3.0 or newer.
 
 ## Setup
 
 1. Get Haggle from CurseForge if you don't have it yet.
 2. Download Haggle App and open it. There's no installer, so keep the file wherever you want.
 3. Windows will probably say it "protected your PC". Click More info, then Run anyway. The reason is [further down](#the-windows-warning).
-4. A page opens in your browser. Pick Horde or Alliance.
+4. A page opens in your browser. Pick your region, ruleset and faction.
 5. If WoW is already open, type `/reload` once. You won't have to do that again for new prices.
 
 It usually finds your WoW folder by itself. If it can't, the page asks you for it, and you want the folder that has `_forever_` in it.
@@ -40,7 +40,9 @@ It also doesn't send anything about you or your characters. The [privacy policy]
 
 If new prices are late, my PC is probably off, since that's where they get made. Haggle keeps using the last ones for up to 7 days, and the app gets new ones as soon as they're out.
 
-If Haggle says its App data is for the other faction, change the faction on the app's page and then `/reload`. The app only gets prices for one faction at a time.
+If Haggle says its App data is for the other faction or another ruleset, pick the right one on the app's page and then `/reload`. The app only gets prices for one faction on one ruleset at a time, so you'll have to change it if you switch to a character somewhere else.
+
+PvP, RP and Europe were added in December 2026, after US Normal. How many of an item sell in a day is worked out by comparing each hour's auctions with the hour before, so those numbers get better over the first couple of weeks.
 
 For anything else, [open an issue](https://github.com/Paperbagjr/Haggle-App/issues). It helps a lot if you paste the log from the bottom of the app's page. Look through it first and take out anything you don't want to share, like your Windows user name.
 
