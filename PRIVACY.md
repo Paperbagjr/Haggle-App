@@ -2,29 +2,24 @@
 
 Last changed December 16, 2026.
 
-**Haggle App collects nothing about you.** There is no account, no tracking and no advertising, and nothing is sold or shared.
+Haggle App doesn't collect anything about you. You don't make an account, and there are no ads or tracking in it.
 
-## What it sends
+## What gets sent
 
-Haggle App makes two kinds of requests, both to GitHub:
+The app asks GitHub for new price files about once an hour. Once a day it also checks if there's a newer version of the app.
 
-- about once an hour, for new price files;
-- once a day, to see whether a newer Haggle App is out.
+These are normal downloads. They include the app's name and version, and you can tell from which price file it asks for whether you picked Horde or Alliance. GitHub can see your IP address, like any website you visit, and [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement) says what they do with it. I can see how many times a file has been downloaded, but not who downloaded it.
 
-These are ordinary downloads. They carry Haggle App's name and version, and your faction shows in which file is asked for. Like any website, GitHub sees the IP address they come from. [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement) covers what it does with that. I can see how many times a file was downloaded, but not by whom.
+## What's saved on your PC
 
-## What it keeps on your PC
+Your faction, your WoW folder and a log are saved in `%LOCALAPPDATA%\Haggle App`. The prices go in WoW's AddOns folder. If you tick "Start with Windows", the app adds itself to the list of programs Windows starts.
 
-- Your faction, your WoW folder and a log of what it did, in `%LOCALAPPDATA%\Haggle App`.
-- The prices, in WoW's AddOns folder.
-- If you tick Start with Windows, an entry in Windows' list of programs to start.
-
-To find WoW, it reads the install folders in Windows' list of installed programs. It doesn't read your characters, your other addons or anything else in WoW's folders, apart from checking that Haggle is there and which game version it's for. None of this leaves your PC.
+To find WoW, it looks at the install folders in Windows' list of installed programs. In your WoW folder it only checks that Haggle is there and which version of the game it's for. It doesn't read your characters or your other addons. None of this leaves your PC.
 
 ## The price files
 
-They hold auction house prices and figures worked out from them, from Blizzard's World of Warcraft Game Data API. They hold no players' names. Nothing in them is built from data more than 30 days old by the time Haggle stops using it, and old files are deleted.
+The price files have auction house prices from Blizzard's World of Warcraft Game Data API, and numbers worked out from those prices. There are no player names in them. By the time Haggle stops using a file, nothing in it is built from data more than 30 days old. Old files get deleted.
 
 ## Questions
 
-[Open an issue](https://github.com/Paperbagjr/Haggle-App/issues). If this policy changes, the new one will be on this page, and its history shows what changed.
+If you have a question, [open an issue](https://github.com/Paperbagjr/Haggle-App/issues). If I change this policy I'll update this page, and you can see the older versions in its history.
